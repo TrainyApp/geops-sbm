@@ -1,4 +1,4 @@
-FROM --platform=$TARGETOS/$TARGETARCH eclipse-temurin:24-jre-alpine
+FROM --platform=$TARGETOS/$TARGETARCH eclipse-temurin:27-jre-alpine
 
 RUN apk add gcompat
 
