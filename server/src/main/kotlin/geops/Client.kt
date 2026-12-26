@@ -67,8 +67,8 @@ class GeopsClient {
         sendCommand(BufferCommand(100.milliseconds, 100))
         sendCommand(
             BBoxCommand(
-                1230173, 6057470, 1347123, 6201936,
-                10,
+                1217676, 6089707, 1359620, 6169699,
+                11,
                 "sbm",
             )
         )
