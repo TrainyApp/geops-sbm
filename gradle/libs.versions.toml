@@ -1,6 +1,6 @@
 [versions]
 kotlin = "2.5.0"
-ktor = "3.6.2"
+ktor = "3.6.3"
 serialization = "1.13.0"
 coroutines = "1.11.0"
 testcontainers = "2.0.5"
@@ -41,16 +41,16 @@ envconf = { group = "dev.schlaubi", name = "stdx-envconf", version = "2.0.0" }
 lettuce-core = { group = "io.lettuce", name = "lettuce-core", version = "7.9.0.RELEASE" }
 
 jansi = { group = "org.fusesource.jansi", name = "jansi", version = "2.4.3" }
-logback = { group = "ch.qos.logback", name = "logback-classic", version = "1.6.8" }
+logback = { group = "ch.qos.logback", name = "logback-classic", version = "1.6.10" }
 logging = { group = "io.github.oshai", name = "kotlin-logging", version = "8.0.7" }
 
 testcontainers = { group = "org.testcontainers", name = "testcontainers", version.ref = "testcontainers" }
 testcontainers-junit-jupiter = { group = "org.testcontainers", name = "testcontainers-junit-jupiter", version.ref = "testcontainers" }
 
 kotlin-gradle-plugin = { group = "org.jetbrains.kotlin", name = "kotlin-gradle-plugin", version.ref = "kotlin" }
-android-gradle-plugin = { group = "com.android.tools.build", name = "gradle", version = "9.4.1" }
+android-gradle-plugin = { group = "com.android.tools.build", name = "gradle", version = "9.5.3" }
 maven-publish-plugin = { group = "com.vanniktech", name = "gradle-maven-publish-plugin", version = "0.37.0" }
-dokka-gradle-plugin = { group = "org.jetbrains.dokka", name = "org.jetbrains.dokka.gradle.plugin", version = "2.3.0" }
+dokka-gradle-plugin = { group = "org.jetbrains.dokka", name = "org.jetbrains.dokka.gradle.plugin", version = "2.3.1" }
 
 [plugins]
 kotlin-plugin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
